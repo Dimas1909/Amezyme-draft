@@ -1,0 +1,421 @@
+/* =========================================================
+   EMERALD DEWATA DESIGN SYSTEM — DARK MODE & LIGHT MODE
+   ========================================================= */
+
+:root,
+[data-color-mode='dark'] {
+  --bg-deep: #050d07;
+  --bg-surface: #0a180d;
+  --bg-elevated: #0f2414;
+  --accent: #66c61c;
+  --accent-strong: #55b50d;
+  --accent-text: #b7f284;
+  --accent-badge-bg: rgba(102, 198, 28, 0.14);
+  --accent-badge-border: rgba(102, 198, 28, 0.32);
+  --text-primary: #f3f7f2;
+  --text-heading: #ffffff;
+  --text-secondary: rgba(226, 238, 224, 0.78);
+  --text-muted: rgba(205, 222, 202, 0.54);
+  --glass-bg: linear-gradient(
+    140deg,
+    rgba(255, 255, 255, 0.095) 0%,
+    rgba(255, 255, 255, 0.03) 48%,
+    rgba(102, 198, 28, 0.06) 100%
+  );
+  --glass-strong-bg: linear-gradient(
+    145deg,
+    rgba(16, 36, 19, 0.82) 0%,
+    rgba(8, 20, 11, 0.88) 60%,
+    rgba(20, 46, 23, 0.8) 100%
+  );
+  --pill-bg: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.11) 0%,
+    rgba(255, 255, 255, 0.04) 100%
+  );
+  --row-bg: rgba(255, 255, 255, 0.035);
+  --row-border: rgba(255, 255, 255, 0.08);
+  --input-bg: rgba(5, 15, 7, 0.68);
+  --border-glass: rgba(255, 255, 255, 0.14);
+  --shadow-glass: 0 24px 64px -16px rgba(0, 0, 0, 0.58),
+    inset 0 1px 0.5px rgba(255, 255, 255, 0.28),
+    inset 0 -1px 1px rgba(102, 198, 28, 0.12);
+  --shadow-strong: 0 28px 70px -14px rgba(0, 0, 0, 0.68),
+    inset 0 1px 0.5px rgba(255, 255, 255, 0.32),
+    inset 0 -1px 1px rgba(102, 198, 28, 0.16);
+  --btn-glass-bg: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.12) 0%,
+    rgba(255, 255, 255, 0.04) 100%
+  );
+  --btn-glass-border: rgba(255, 255, 255, 0.18);
+  --slider-track: rgba(255, 255, 255, 0.16);
+  --glare-color: rgba(255, 255, 255, 0.2);
+  --glass-intensity: 0.85;
+  --depth-3d: 1;
+  --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif;
+}
+
+/* =========================================================
+   LIGHT MODE — EMERALD DEWATA BOTANICAL ALABASTER
+   ========================================================= */
+
+[data-color-mode='light'] {
+  --bg-deep: #f3f7f2;
+  --bg-surface: #ffffff;
+  --bg-elevated: #e8f1e6;
+  --accent: #52b30e;
+  --accent-strong: #3e9106;
+  --accent-text: #276904;
+  --accent-badge-bg: rgba(82, 179, 14, 0.12);
+  --accent-badge-border: rgba(62, 145, 6, 0.28);
+  --text-primary: #0f2412;
+  --text-heading: #09180b;
+  --text-secondary: rgba(18, 44, 22, 0.76);
+  --text-muted: rgba(22, 52, 26, 0.56);
+  --glass-bg: linear-gradient(
+    140deg,
+    rgba(255, 255, 255, 0.82) 0%,
+    rgba(248, 252, 247, 0.68) 52%,
+    rgba(225, 244, 214, 0.55) 100%
+  );
+  --glass-strong-bg: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.9) 0%,
+    rgba(244, 250, 242, 0.86) 60%,
+    rgba(232, 245, 227, 0.88) 100%
+  );
+  --pill-bg: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.88) 0%,
+    rgba(238, 247, 235, 0.75) 100%
+  );
+  --row-bg: rgba(18, 52, 24, 0.04);
+  --row-border: rgba(18, 52, 24, 0.1);
+  --input-bg: rgba(255, 255, 255, 0.92);
+  --border-glass: rgba(20, 62, 26, 0.13);
+  --shadow-glass: 0 20px 48px -16px rgba(15, 45, 20, 0.12),
+    inset 0 1px 0.5px rgba(255, 255, 255, 0.95),
+    inset 0 -1px 1px rgba(82, 179, 14, 0.08);
+  --shadow-strong: 0 24px 56px -14px rgba(15, 45, 20, 0.16),
+    inset 0 1px 1px rgba(255, 255, 255, 0.98),
+    inset 0 -1px 1px rgba(82, 179, 14, 0.12);
+  --btn-glass-bg: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.92) 0%,
+    rgba(235, 246, 232, 0.82) 100%
+  );
+  --btn-glass-border: rgba(20, 62, 26, 0.18);
+  --slider-track: rgba(20, 62, 26, 0.16);
+  --glare-color: rgba(255, 255, 255, 0.65);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  background-color: var(--bg-deep);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+  transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+body {
+  background-color: var(--bg-deep);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+::selection {
+  background: rgba(102, 198, 28, 0.3);
+  color: var(--text-heading);
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.03em;
+  color: var(--text-heading);
+}
+
+/* =========================================================
+   LIQUID GLASS & OPTICAL REFRACTION SURFACES
+   ========================================================= */
+
+.liquid-glass {
+  position: relative;
+  background: var(--glass-bg);
+  backdrop-filter: blur(calc(28px * var(--glass-intensity))) saturate(180%);
+  -webkit-backdrop-filter: blur(calc(28px * var(--glass-intensity))) saturate(180%);
+  border: 1px solid var(--border-glass);
+  box-shadow: var(--shadow-glass);
+  transition: background 0.35s ease, border-color 0.3s ease, box-shadow 0.35s ease;
+}
+
+.liquid-glass-strong {
+  position: relative;
+  background: var(--glass-strong-bg);
+  backdrop-filter: blur(calc(36px * var(--glass-intensity))) saturate(190%);
+  -webkit-backdrop-filter: blur(calc(36px * var(--glass-intensity))) saturate(190%);
+  border: 1px solid var(--border-glass);
+  box-shadow: var(--shadow-strong);
+  transition: background 0.35s ease, border-color 0.3s ease, box-shadow 0.35s ease;
+}
+
+.liquid-pill {
+  background: var(--pill-bg);
+  backdrop-filter: blur(22px) saturate(180%);
+  -webkit-backdrop-filter: blur(22px) saturate(180%);
+  border: 1px solid var(--border-glass);
+  box-shadow: var(--shadow-glass);
+}
+
+.btn-apple-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 28px;
+  border-radius: 9999px;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: -0.01em;
+  color: #051406;
+  background: linear-gradient(180deg, #86e538 0%, #62c319 100%);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  box-shadow:
+    0 12px 30px -8px rgba(82, 179, 14, 0.48),
+    inset 0 1px 1px rgba(255, 255, 255, 0.65);
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.25s ease;
+}
+
+.btn-apple-primary:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow:
+    0 18px 38px -8px rgba(82, 179, 14, 0.62),
+    inset 0 1px 1.5px rgba(255, 255, 255, 0.8);
+  filter: brightness(1.03);
+}
+
+.btn-apple-glass {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 28px;
+  border-radius: 9999px;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: -0.01em;
+  color: var(--text-heading);
+  background: var(--btn-glass-bg);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid var(--btn-glass-border);
+  box-shadow: var(--shadow-glass);
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.28s ease;
+}
+
+.btn-apple-glass:hover {
+  transform: translateY(-2px) scale(1.02);
+  border-color: var(--accent);
+}
+
+/* =========================================================
+   ORGANIC LIQUID MORPH ANIMATIONS
+   ========================================================= */
+
+@keyframes liquidMorph {
+  0%, 100% {
+    border-radius: 62% 38% 46% 54% / 60% 44% 56% 40%;
+    transform: rotate(0deg) scale(1);
+  }
+  33% {
+    border-radius: 42% 58% 64% 36% / 44% 58% 42% 56%;
+    transform: rotate(6deg) scale(1.04);
+  }
+  66% {
+    border-radius: 54% 46% 38% 62% / 52% 38% 62% 48%;
+    transform: rotate(-5deg) scale(0.97);
+  }
+}
+
+.morph-orb {
+  animation: liquidMorph 14s ease-in-out infinite;
+}
+
+.morph-frame {
+  transition: border-radius 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* =========================================================
+   LAYOUT & TYPOGRAPHY UTILITIES
+   ========================================================= */
+
+.apple-container {
+  width: 100%;
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 0 22px;
+}
+
+.apple-container-wide {
+  width: 100%;
+  max-width: 1340px;
+  margin: 0 auto;
+  padding: 0 22px;
+}
+
+.eyebrow-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--accent-text);
+  background: var(--accent-badge-bg);
+  border: 1px solid var(--accent-badge-border);
+}
+
+.headline-xl {
+  font-size: clamp(2.25rem, 6vw, 5.1rem);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+}
+
+.headline-lg {
+  font-size: clamp(1.8rem, 4.1vw, 3.4rem);
+  font-weight: 700;
+  line-height: 1.09;
+  letter-spacing: -0.034em;
+}
+
+.headline-md {
+  font-size: clamp(1.3rem, 2.4vw, 2.05rem);
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -0.026em;
+}
+
+.text-gradient-emerald {
+  background: linear-gradient(125deg, #a8f064 0%, #66c61c 55%, #2fb872 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+[data-color-mode='light'] .text-gradient-emerald {
+  background: linear-gradient(125deg, #3c9906 0%, #247805 55%, #0f693c 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* =========================================================
+   INLINE EDIT MODE STYLING
+   ========================================================= */
+
+.editable-active {
+  outline: 1.5px dashed var(--accent);
+  outline-offset: 4px;
+  border-radius: 6px;
+  cursor: text;
+  transition: outline-color 0.2s ease, background-color 0.2s ease;
+}
+
+.editable-active:hover,
+.editable-active:focus {
+  outline: 1.5px solid var(--accent);
+  background-color: var(--accent-badge-bg);
+}
+
+/* Custom Range Slider */
+input[type='range'].apple-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--slider-track);
+  outline: none;
+}
+
+input[type='range'].apple-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 2.5px solid var(--accent);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  transition: transform 0.18s ease;
+}
+
+input[type='range'].apple-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.14);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-deep);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(102, 198, 28, 0.34);
+  border-radius: 999px;
+}
+
+@media (max-width: 640px) {
+  .apple-container,
+  .apple-container-wide {
+    padding: 0 16px;
+  }
+  .btn-apple-primary,
+  .btn-apple-glass {
+    padding: 13px 20px;
+    font-size: 0.9rem;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}

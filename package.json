@@ -1,0 +1,27 @@
+{
+  "name": "amezyme-dewata",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "framer-motion": "^14.14.0",
+    "lenis": "^1.3.30",
+    "lucide-react": "^1.87.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "sharp": "^0.35.6",
+    "vite": "^8.4.1"
+  },
+  "type": "module"
+}
